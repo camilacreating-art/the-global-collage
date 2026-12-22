@@ -32,12 +32,16 @@ time, tell her what each one is for in a sentence, and wait for her when a step 
 2. **Tools.** Check for `git`, `node` (version 20 or newer), `gh` (GitHub's tool) and `vercel` (Vercel's tool).
    Install what is missing (on a Mac: Homebrew, then `brew install git node gh`, then `npm install -g vercel`).
 3. **Sign in.** Run `gh auth login` and `vercel login`. Each one opens her browser; she signs in there herself.
-4. **Her own copy of the code.** In the folder she chose:
+4. **Her own copy of the code.** **If Dre already sent her the code** (GitHub emailed her an invite to accept the
+   repository `the-global-collage`, and it now shows under her own GitHub account): clone *her* copy in the folder
+   she chose, `gh repo clone the-global-collage .`, run `npm test`, and skip the rest of this step. Otherwise, in
+   the folder she chose:
    `git clone https://github.com/andressimonc/the-global-collage.git .`, then `npm test` (both checks must pass).
    Make it hers: `git remote remove origin`, then
    `gh repo create the-global-collage --private --source . --remote origin --push`. From now on her GitHub
    account holds the code, with its whole history. (If the old address no longer opens, ask Dre to open it again.)
-5. **Her hosting.** Run `vercel link` (choose: set up a new project, her own account, name `the-global-collage`).
+5. **Her hosting.** **If she already imported it in Vercel's website** (Add New › Project › the-global-collage ›
+   Deploy), just run `vercel link` and pick that project, then do the three checks below. Otherwise: run `vercel link` (choose: set up a new project, her own account, name `the-global-collage`).
    Then connect it to her GitHub repo: `vercel git connect`. From then on **every push to `main` publishes the
    site** by itself. Run `vercel deploy --prod` once now, and open the address it prints (`...vercel.app`):
    - every page in section 2 opens;
