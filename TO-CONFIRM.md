@@ -1,27 +1,23 @@
 # To confirm — The Global Collage website
 
-What is still missing from Camila, as of the handover (late October 2026). When she supplies something, put it in
-and strike the line. How the site works: `CLAUDE.md`.
+What is still missing from Camila, checked against her live shop on 2026-12-28. When she supplies something, put it
+in and strike the line. How the site works: `CLAUDE.md`.
 
 ## The forms
 
-- **Activation**: not confirmed at the handover. Steps in `CLAUDE.md`, section 1, step 8.
+- **Activation**: not confirmed. Steps in `CLAUDE.md`, section 5.
 
 ## In her Shopify
 
-- **No product has a picture in Shopify** (0 of 25 on 2026-10-19). The site borrows its own files of each piece,
-  so the site looks right, but Shopify's checkout and her stock Shopify pages show none. Adding the picture to
-  each product fixes both.
-- **Medium and size per piece** show as placeholders on every product page. They belong in product metafields
-  (namespace `custom`: `medium`, `dimensions`, `year`), with Storefront access allowed.
-- **Year** is missing for Dibujo Libre, Female Cactus, Let It Out, Lucky Pleasures, and Tears water the soul
-  (Pink) and (Silver).
-- **Which pieces are sold?** Her copy says 11 originals sold at Tripping Animals, but all 25 are listed as 1 in
-  stock. A sold piece should have 0 in stock; the site then shows "Sold" and no add button.
+Already done by her: medium, size, year and story on all 32 products; 8 originals marked sold; 7 prints and bags added.
+
+- **The 25 originals have no picture in Shopify.** The site borrows its own files of each piece, so the site looks
+  right, but Shopify's checkout shows none. Adding the picture to each product fixes it.
+- **Which pieces are sold?** Her copy says 11 originals sold at Tripping Animals; 8 are marked sold.
+- **"LAT IT OUT (Print)"**: a typo for "Let It Out"? It is also in both collections, prints and goods.
 - **Three pieces carry different names in Shopify and in her files**: "Let It Out" (file: Let Out), "Gaga Ate"
   (Gaga's Offering), "Dibujo Libre" (Day # 25 Dibujo Medium). The site treats each pair as the same piece.
   Please confirm.
-- **"Originals from $111"** (her copy) is shown with the lowest price in her store instead ($77 on 2026-10-16).
 
 ## For the site
 
@@ -31,7 +27,7 @@ and strike the line. How the site works: `CLAUDE.md`.
 - **Commissions in progress**: pictures (one placeholder; her folder was empty).
 - **Eight originals only exist as small files** and cannot be shown large or zoomed: Blues, Candy, Day # 25,
   Home, Looking, Royal Love Story, Small World, Tears Water The Soul - Pink.
-- **The Mac Miller lyrics piece**: which one is it? The copy says to keep it out of prints (no prints yet).
+- **The Mac Miller lyrics piece**: which one is it? The copy says to keep it out of prints.
 - **Newsletter**: sign-ups arrive as emails in her inbox. If she wants a mailing list (Shopify Email,
   Mailchimp…), they can go there instead.
 
