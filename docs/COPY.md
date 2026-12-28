@@ -48,7 +48,7 @@ One-of-a-kind mixed media art by Camila Castillo. Shop originals and prints.
 H1: I make worlds out of fragments.
 
 Subhead: Original pop surrealist collage, handmade mixed media art in Miami from recycled
-magazines. Each piece is born out of one unique emotion.
+magazines and materials. Each piece is born out of one unique emotion.
 
 Primary button: Explore the collection (links to Shop)
 
